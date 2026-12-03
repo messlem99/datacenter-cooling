@@ -1,0 +1,79 @@
+{
+  "training_intervals": 2592,
+  "validation_intervals": 864,
+  "test_intervals": 864,
+  "ridge_alpha": 1,
+  "identification": {
+    "fit_samples": 420,
+    "holdout_samples": 179,
+    "holdout_mae_t1_c": 0.3662,
+    "holdout_mae_t2_c": 3.6169,
+    "maximum_underprediction_c": 0.8092,
+    "converged": true,
+    "parameters": {
+      "loss_1_per_s": 0.0042665519378271505,
+      "loss_2_per_s": 0.0010000000000000018,
+      "coupling_1_per_s": 1.8542776862328633e-32,
+      "coupling_2_per_s": 0.001731073250114784,
+      "gain_1_c_per_s": 0.27161541074258655,
+      "gain_2_c_per_s": 0.0930733289701172
+    }
+  },
+  "selected_pid_gains": {
+    "proportional": 0.07,
+    "integral_per_s": 0.0009,
+    "derivative_s": 0.35
+  },
+  "heldout_match": true,
+  "extended_match": true,
+  "heldout_development_peak_goal_met": false,
+  "commissioning": {
+    "cooling_wh": 724.3125,
+    "fan_wh": 103.0826,
+    "compute_wh": 3133.2391,
+    "unserved_workload_wh": 0.0,
+    "peak_combined_w": 43071.61,
+    "peak_coil_thermal_w": 32256.01,
+    "tripped_racks": 0,
+    "peak_c": 39.8119,
+    "time_above_target_rack_s": 100,
+    "exposure_c_min": 1.5647,
+    "limit_samples": 0,
+    "protective_updates": 7,
+    "fallback_updates": 6
+  },
+  "commissioning_watchdog_intervals": 8,
+  "commissioning_scheduler_period_s": 0.05,
+  "commissioning_deadline_misses": 0,
+  "commissioning_cycle_max_ms": 12.173,
+  "nine_rack_fixed_cooling_capacity": {
+    "cooling_wh": 4980.485,
+    "fan_wh": 1218.081,
+    "compute_wh": 13114.2262,
+    "unserved_workload_wh": 91015.311,
+    "peak_combined_w": 112467.57,
+    "peak_coil_thermal_w": 59000.0,
+    "tripped_racks": 9,
+    "peak_c": 46.0118,
+    "time_above_target_rack_s": 4825,
+    "exposure_c_min": 335.1167,
+    "limit_samples": 258,
+    "protective_updates": 306,
+    "fallback_updates": 331
+  },
+  "nine_rack_scaled_cooling_capacity": {
+    "cooling_wh": 29150.3321,
+    "fan_wh": 4500.5355,
+    "compute_wh": 104129.5373,
+    "unserved_workload_wh": 0,
+    "peak_combined_w": 131059.3,
+    "peak_coil_thermal_w": 98299.37,
+    "tripped_racks": 0,
+    "peak_c": 39.1416,
+    "time_above_target_rack_s": 2610,
+    "exposure_c_min": 15.1748,
+    "limit_samples": 0,
+    "protective_updates": 0,
+    "fallback_updates": 0
+  }
+}

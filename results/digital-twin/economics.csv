@@ -1,0 +1,3 @@
+policy,modeled_hours,annual_cooling_kwh,annual_cost_at_012_per_kwh,cooling_wh,fan_wh,compute_wh,unserved_workload_wh,peak_combined_w,peak_coil_thermal_w,tripped_racks,peak_c,time_above_target_rack_s,exposure_c_min,limit_samples,protective_updates,fallback_updates
+pid,2.0,72123.97,8654.88,16466.659,2664.8638,57975.6071,0.0,46753.89,32891.09,0,38.4221,560,1.6307,0,0,0
+mpc_ridge,2.0,70987.74,8518.53,16207.2475,2462.2012,57975.6071,0.0,46778.8,33034.93,0,38.4552,590,2.0001,0,0,0

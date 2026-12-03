@@ -1,0 +1,64 @@
+{
+  "arrival_only_power_assumptions": [
+    {
+      "scale_multiplier": 1.0,
+      "ridge_alpha": 1,
+      "tokens_at_capacity": [
+        93115.04999999999,
+        92922.59999999999,
+        91927.2
+      ],
+      "heldout_energy_comparison_qualified": {
+        "2024-05-12T00:00:00+00:00": true,
+        "2024-05-14T08:00:00+00:00": true,
+        "2024-05-16T10:00:00+00:00": true
+      }
+    },
+    {
+      "scale_multiplier": 2.0,
+      "ridge_alpha": 1,
+      "tokens_at_capacity": [
+        186230.09999999998,
+        185845.19999999998,
+        183854.4
+      ],
+      "heldout_energy_comparison_qualified": {
+        "2024-05-12T00:00:00+00:00": true,
+        "2024-05-14T08:00:00+00:00": false,
+        "2024-05-16T10:00:00+00:00": false
+      }
+    }
+  ],
+  "lab_single_record": {
+    "fit_samples": 420,
+    "holdout_samples": 179,
+    "holdout_mae_t1_c": 0.3662,
+    "holdout_mae_t2_c": 3.6169,
+    "maximum_underprediction_c": 0.8092,
+    "converged": true,
+    "parameters": {
+      "loss_1_per_s": 0.004266551939846313,
+      "loss_2_per_s": 0.0010000000000000093,
+      "coupling_1_per_s": 1.418471220695507e-29,
+      "coupling_2_per_s": 0.0017310732511953363,
+      "gain_1_c_per_s": 0.27161541082284074,
+      "gain_2_c_per_s": 0.09307332891540407
+    }
+  },
+  "lab_joint_fit": {
+    "fit_samples": 1021,
+    "holdout_samples": 179,
+    "holdout_mae_t1_c": 0.5029,
+    "holdout_mae_t2_c": 1.6923,
+    "maximum_underprediction_c": 1.4448,
+    "converged": true,
+    "parameters": {
+      "loss_1_per_s": 0.004520230576939874,
+      "loss_2_per_s": 0.0036973958852678282,
+      "coupling_1_per_s": 1.6648816463899635e-17,
+      "coupling_2_per_s": 0.0012898514716368488,
+      "gain_1_c_per_s": 0.2736650395019474,
+      "gain_2_c_per_s": 0.1588948808748329
+    }
+  }
+}

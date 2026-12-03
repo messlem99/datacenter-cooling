@@ -1,0 +1,5 @@
+policy,target_c,cooling_wh,fan_wh,compute_wh,unserved_workload_wh,peak_combined_w,peak_coil_thermal_w,tripped_racks,peak_c,time_above_target_rack_s,exposure_c_min,limit_samples,protective_updates,fallback_updates
+pid,35.5,9825.8047,1582.2924,34709.8458,0.0,46753.89,32891.09,0,38.422,280,0.8149,0,0,0
+mpc_persistence,35.5,9635.4185,1432.853,34709.8458,0.0,46801.0,33085.86,0,38.4827,325,1.1521,0,0,0
+mpc_trend,35.5,9528.7982,1354.2198,34709.8458,0.0,46995.38,33748.06,0,38.7611,1440,5.7894,0,0,0
+mpc_ridge,35.5,9665.5042,1455.8524,34709.8458,0.0,46778.8,33034.93,0,38.4551,295,1.0001,0,0,0

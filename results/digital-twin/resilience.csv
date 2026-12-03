@@ -1,0 +1,8 @@
+tick,elapsed_s,plc_pid,last_command_tick,watchdog,requested_duty_pct,applied_duty_pct,phase,controller_pid
+0,5.00047,37276,0,0,25,25,operating,37282
+1,10.000392,37276,0,0,25,25,process_crash,37282
+2,15.00051,37276,0,1,100,49,process_crash,37282
+3,20.000667,37276,3,0,25,25,process_restart,37504
+4,25.003469,37276,3,0,25,25,tcp_disconnection,37504
+5,30.000278,37276,3,1,100,49,tcp_disconnection,37504
+6,35.000192,37276,6,0,25,25,tcp_reconnection,37504

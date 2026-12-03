@@ -1,0 +1,7 @@
+scenario,method,cooling_wh,peak_cooling_w,peak_combined_w,peak_temperature_c,temperature_sd_c,sampled_seconds_above_target,degree_minutes_above_target,samples_at_or_above_limit,step_response_s,fallback_samples,protective_samples
+nominal,conventional,2.1225,8.211,57.471,39.75,2.714,800,9.899,0,20,0,0
+nominal,predictive,2.366,10.0,59.071,38.844,2.446,575,2.846,0,0,0,0
+telemetry_loss,conventional,2.1465,10.0,61.0,39.75,2.697,760,9.216,0,20,0,6
+telemetry_loss,predictive,2.3082,10.0,61.0,39.502,2.485,545,4.517,0,0,20,6
+reduced_airflow,conventional,2.3006,10.0,59.0,42.013,2.937,835,16.079,0,15,0,0
+reduced_airflow,predictive,2.4458,10.0,59.071,42.014,2.736,625,12.149,0,0,0,0
